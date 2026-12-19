@@ -1,3 +1,4 @@
+/* https://projecteuler.net/problem=12 */
 #include <assert.h>
 // #include <stdio.h>
 #include <math.h>

@@ -1,3 +1,4 @@
+/* https://projecteuler.net/problem=1 */
 #include <assert.h>
 
 int mults(int max){

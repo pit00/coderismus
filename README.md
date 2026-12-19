@@ -161,7 +161,7 @@
 ---
 
 [Quadratic Primes (27)](https://projecteuler.net/problem=27)
-- [ ] [C](./c/quad.c)
+- [X] [C](./c/quad.c)
 - [ ] Python
 
 ---
