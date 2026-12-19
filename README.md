@@ -167,8 +167,8 @@
 ---
 
 [Number Spiral Diagonals (28)](https://projecteuler.net/problem=28)
-- [ ] C
-- [X] [Python](./python/diagonals.py)
+- [ ] [C](./c/diagonals.c)
+- [ ] [Python](./python/diagonals.py)
 
 ---
 
@@ -192,7 +192,7 @@
 
 [Circular Primes (35)](https://projecteuler.net/problem=35)
 - [ ] C
-- [X] [Python](./python/circular.ipynb)
+- [ ] [Python](./python/circular.ipynb)
 
 ### Exercism
 
