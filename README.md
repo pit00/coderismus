@@ -173,7 +173,7 @@
 ---
 
 [Number Spiral Diagonals (29)](https://projecteuler.net/problem=29)
-- [ ] C
+- [X] [C](./c/distinct.c)
 - [ ] Python
 
 ---
