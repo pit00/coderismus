@@ -190,6 +190,12 @@
 
 ---
 
+[Pandigital Products (32)](https://projecteuler.net/problem=32)
+- [ ] [C](./c/pandigital.c)
+- [ ] Python
+
+---
+
 [Circular Primes (35)](https://projecteuler.net/problem=35)
 - [ ] C
 - [ ] [Python](./python/circular.ipynb)
