@@ -167,7 +167,7 @@
 ---
 
 [Number Spiral Diagonals (28)](https://projecteuler.net/problem=28)
-- [ ] [C](./c/diagonals.c)
+- [X] [C](./c/diagonals.c)
 - [ ] [Python](./python/diagonals.py)
 
 ---
@@ -258,7 +258,7 @@
 
 [Minesweeper](https://exercism.org/tracks/python/exercises/minesweeper)
 - [ ] C
-- [X] [Python](./python/freelance.ipynb)
+- [X] [Python](./python/mines.ipynb)
 
 ### Codewars
 
