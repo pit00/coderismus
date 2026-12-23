@@ -3,16 +3,16 @@
 #include <stdio.h>
 #include <stdbool.h>
 
-bool seen[10] = {false};
-bool products[999999] = {false};
+bool seen[10] = {false}; // bool for repeated digits
+bool products[10000] = {false}; // bool to set unique products calc
 
+// convert number to the sum of each digit
 int number_value(int numb){
     int i = 0, sum = 0, val = 0;
     char array[10];
     sprintf(array, "%d", numb);
     
     while(array[i] != '\0') {
-        // printf("%d\n", array[i]);
         val = array[i] - '0';
         if(!seen[val]){
             seen[val] = true;
@@ -23,40 +23,54 @@ int number_value(int numb){
         i++;
     }
     
-    // printf("%d\n", sum);
     return sum;
 }
+
 int pandigital(void){
-    // 99*99 = 4 digits > 8 in total
-    // 9999*999 is more than 9
-    // so the pair must be digits 3 * 2 = 5
-    // int max = 987;
-    // int min = 12;
-    int calc = 0, total = 0;
+    // must be 9 digits in total
+    // 67 * 89 = 5963 -> less than 9
+    // 3456 * 789 = 2726784 -> more than 9
+    // so the pair prod must be digits [3] * [2] = [4] and [1] * [4] = [4]
+    int calc = 0, total = 0, aux = 0;
+    int unique = number_value(123456789); // 45
     
-    int unique = number_value(123456789);
-    // printf("%d\n", unique);
     for(int k = 1; k < 10; k++){
         seen[k] = false;
-        // printf("%d [%d]\n", seen[k], k);
     }
-    int aux = 0;
     
+    // [3] and [2]
     for(int i = 987; i > 123; i--){
-        for(int j = 12; j < 99; j++){
+        for(int j = 12; j < 98; j++){
             calc = i * j;
-            if(calc > 9999) // ?
+            if(calc > 9999) // pass 4 digits
                 continue;
+            
             aux = number_value(i) + number_value(j) + number_value(calc);
-            // printf("%d x %d = %d [%d]\n", i, j, calc, aux);
             if (aux == unique){
-                printf("%d x %d = %d [%d]\n", i, j, calc, aux);
-                total += i;
-                total += j;
+                // printf("%d x %d = %d [%d]\n", i, j, calc, aux);
                 if(!products[calc]){
                     total += calc;
                     products[calc] = true;
-                    printf("%d\n", total);
+                }
+            }
+            for(int k = 0; k < 10; k++){
+                seen[k] = false;
+            }
+        }
+    }
+    
+    // [1] and [4]
+    for(int i = 9; i > 0; i--){
+        for(int j = 1234; j < 9876; j++){
+            calc = i * j;
+            if(calc > 9999) // pass 4 digits
+                continue;
+            
+            aux = number_value(i) + number_value(j) + number_value(calc);
+            if (aux == unique){
+                if(!products[calc]){
+                    total += calc;
+                    products[calc] = true;
                 }
             }
             for(int k = 0; k < 10; k++){
@@ -66,6 +80,7 @@ int pandigital(void){
     }
     
     
+    // printf("%d\n", total);
     return total;
 }
 

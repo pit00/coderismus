@@ -191,7 +191,13 @@
 ---
 
 [Pandigital Products (32)](https://projecteuler.net/problem=32)
-- [ ] [C](./c/pandigital.c)
+- [X] [C](./c/pandigital.c)
+- [ ] Python
+
+---
+
+[Pandigital Products (33)](https://projecteuler.net/problem=33)
+- [ ] C
 - [ ] Python
 
 ---
