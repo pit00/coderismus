@@ -197,7 +197,7 @@
 ---
 
 [Pandigital Products (33)](https://projecteuler.net/problem=33)
-- [ ] C
+- [X] [C](./c/cancelling.c)
 - [ ] Python
 
 ---
