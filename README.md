@@ -196,8 +196,14 @@
 
 ---
 
-[Pandigital Products (33)](https://projecteuler.net/problem=33)
+[Digit Cancelling Fractions (33)](https://projecteuler.net/problem=33)
 - [X] [C](./c/cancelling.c)
+- [ ] Python
+
+---
+
+[Digit Factorials (34)](https://projecteuler.net/problem=34)
+- [X] [C](./c/factorials.c)
 - [ ] Python
 
 ---
@@ -205,6 +211,12 @@
 [Circular Primes (35)](https://projecteuler.net/problem=35)
 - [ ] C
 - [ ] [Python](./python/circular.ipynb)
+
+---
+
+[Double-base Palindromes (36)](https://projecteuler.net/problem=36)
+- [ ] C
+- [ ] Python
 
 ### Exercism
 
