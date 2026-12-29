@@ -215,7 +215,7 @@
 ---
 
 [Double-base Palindromes (36)](https://projecteuler.net/problem=36)
-- [ ] C
+- [X] [C](./c/palindromes.c)
 - [ ] Python
 
 ### Exercism
