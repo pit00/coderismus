@@ -218,6 +218,12 @@
 - [X] [C](./c/palindromes.c)
 - [ ] Python
 
+---
+
+[Truncatable Primes (37)](https://projecteuler.net/problem=37)
+- [X] [C](./c/truncatable.c)
+- [ ] Python
+
 ### Exercism
 
 [Armstrong Numbers](https://exercism.org/tracks/r/exercises/armstrong-numbers)
