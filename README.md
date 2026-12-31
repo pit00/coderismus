@@ -224,6 +224,12 @@
 - [X] [C](./c/truncatable.c)
 - [ ] Python
 
+---
+
+[Pandigital Multiples (38)](https://projecteuler.net/problem=38)
+- [ ] [C](./c/panmult.c)
+- [ ] Python
+
 ### Exercism
 
 [Armstrong Numbers](https://exercism.org/tracks/r/exercises/armstrong-numbers)
